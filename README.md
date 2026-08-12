@@ -6,7 +6,7 @@ This project demonstrates how two processes communicate reliably over a network 
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 The project consists of two programs:
 
@@ -33,7 +33,7 @@ The project consists of two programs:
 
 ---
 
-## 🚀 Features
+## Features
 
 * TCP-based client-server communication
 * IPv4 socket programming
@@ -46,7 +46,7 @@ The project consists of two programs:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology        | Purpose                               |
 | ----------------- | ------------------------------------- |
@@ -59,7 +59,7 @@ The project consists of two programs:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 tcp-client-server/
@@ -71,7 +71,7 @@ tcp-client-server/
 
 ---
 
-## 🔑 Important Socket Concepts
+## Important Socket Concepts
 
 ### 1. Socket
 
@@ -89,7 +89,7 @@ Here:
 
 ---
 
-## 🖥️ Server Workflow
+## Server Workflow
 
 The TCP server follows these steps:
 
@@ -161,7 +161,7 @@ close(server_fd);
 
 ---
 
-## 💻 Client Workflow
+## Client Workflow
 
 The TCP client follows these steps:
 
@@ -210,7 +210,7 @@ close(sock);
 
 ---
 
-## 🔄 TCP Connection Establishment
+## TCP Connection Establishment
 
 When the client connects to the server, TCP establishes a connection using the **three-way handshake**:
 
@@ -231,7 +231,7 @@ After the connection is established, application data can be exchanged.
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ### 1. Clone the Repository
 
@@ -254,7 +254,7 @@ g++ client.cpp -o client
 
 ---
 
-## 🖥️ Start the Server
+## Start the Server
 
 Open the first terminal:
 
@@ -273,7 +273,7 @@ Waiting for client connection...
 
 ---
 
-## 💻 Start the Client
+## Start the Client
 
 Open another terminal:
 
@@ -305,7 +305,7 @@ Server: Hello Client
 
 ---
 
-## 🧪 Example Communication
+## Example Communication
 
 ### Client
 
@@ -327,7 +327,7 @@ Response sent.
 
 ---
 
-## 🌐 Localhost Communication
+## Localhost Communication
 
 For testing both programs on the same computer, the client can connect to:
 
@@ -354,7 +354,7 @@ The port number can be configured in the server and must match the port used by 
 
 ---
 
-## 🧠 Key Functions Used
+## Key Functions Used
 
 | Function    | Purpose                        |
 | ----------- | ------------------------------ |
@@ -369,7 +369,7 @@ The port number can be configured in the server and must match the port used by 
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 Possible improvements to this project include:
 
@@ -386,22 +386,7 @@ Possible improvements to this project include:
 
 ---
 
-## 📌 TCP vs UDP
-
-This project uses **TCP** because TCP provides:
-
-* Connection-oriented communication
-* Reliable delivery
-* Ordered data
-* Error detection
-* Retransmission of lost packets
-* Flow and congestion control
-
-Unlike TCP, UDP is connectionless and does not guarantee delivery or ordering.
-
----
-
-## 🏗️ Architecture
+## Architecture
 
 ```text
                     Application Layer
@@ -423,7 +408,7 @@ Unlike TCP, UDP is connectionless and does not guarantee delivery or ordering.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Roshan Polai**
 ---
